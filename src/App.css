@@ -1,0 +1,73 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
+  margin-left: 0;
+  margin-bottom: 10px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #242323;
+  background-color: #fff;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  color: #242323;
+  font-weight: 400;
+}
+
+.filter-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.filter-btn.active {
+  background-color: #242323;
+  color: white;
+  border-color: #242323;
+}
+
+.project-list {
+  column-count: 3;
+  column-gap: 10px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.project-item {
+  break-inside: avoid;
+  margin-bottom: 10px;
+  display: block;
+  page-break-inside: avoid;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+}
